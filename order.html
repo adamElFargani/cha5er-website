@@ -1,0 +1,108 @@
+
+<!-- Document Setup -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order — CHA5ER</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!--  HEADER AND NAVIGETION  -->
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html">CHA5ER<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a><a href="music.html">Music</a>
+      <a href="tickets.html">Tour</a><a class="active" href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+
+  <main class="inner-page">
+    <section class="page-intro">
+      <p class="eyebrow">OFFICIAL CHA5ER STORE</p>
+      <h1>PLACE YOUR<br><span>ORDER.</span></h1>
+      <p>Choose your show tickets and CHA5ER tour merch below.</p>
+    </section>
+
+    <!-- ORDER FORM -->
+
+    <form id="order-form" class="order-layout">
+      <div>
+        <section class="order-group">
+          <p class="eyebrow">01 / YOUR SHOW</p><h2>TICKETS</h2>
+          <div class="order-grid">
+            <div class="order-field">
+              <label for="show">Choose a show</label>
+              <select id="show" name="show">
+                <option value="Toronto, ON" data-price="45">Toronto, ON — 7:30pm January 15, 2027</option>
+              </select>
+            </div>
+            <div class="order-field">
+              <label for="ticket-quantity">Ticket quantity</label>
+              <input id="ticket-quantity" name="ticket-quantity" type="number" min="0" max="10" value="1">
+            </div>
+          </div>
+        </section>
+
+        <section class="order-group">
+          <p class="eyebrow">02 / TOUR MERCH</p><h2>MERCHANDISE</h2>
+          <div class="order-grid">
+            <div class="order-field">
+              <label for="tshirt">CHA5ER T-shirt — $35</label>
+              <select id="tshirt" name="tshirt"><option value="0">No T-shirt</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+            </div>
+            <div class="order-field">
+              <label for="hoodie">CHA5ER Hoodie — $80</label>
+              <select id="hoodie" name="hoodie"><option value="0">No Hoodie</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+            </div>
+            <div class="order-field">
+              <label for="beanie">CHA5ER Beanie — $30</label>
+              <select id="beanie" name="beanie"><option value="0">No Beanie</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+            </div>
+            <div class="order-field">
+              <label for="size">Clothing size</label>
+              <select id="size" name="size"><option value="Not selected">Select size</option><option>Small</option><option>Medium</option><option>Large</option><option>XL</option><option>XXL</option></select>
+            </div>
+          </div>
+          <p class="order-note">Choose a size if you're ordering a T-shirt or hoodie.</p>
+        </section>
+
+        <section class="order-group">
+          <p class="eyebrow">03 / YOUR DETAILS</p><h2>CONTACT INFORMATION</h2>
+          <div class="order-grid">
+            <div class="order-field"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your full name" required></div>
+            <div class="order-field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+          </div>
+          <div class="order-field"><label for="address">Shipping address (for merch)</label><input id="address" name="address" type="text" placeholder="Street address"></div>
+        </section>
+      </div>
+
+      <!-- ORDER SUMMARY -->
+
+      <aside class="order-summary">
+        <p class="eyebrow">YOUR CART</p><h2>ORDER SUMMARY</h2>
+        <div class="summary-line"><span id="ticket-label">1 × Ticket — Toronto, ON</span><span id="ticket-cost">$45.00</span></div>
+        <div class="summary-line"><span id="tshirt-label">T-shirt × 0</span><span id="tshirt-cost">$0.00</span></div>
+        <div class="summary-line"><span id="hoodie-label">Hoodie × 0</span><span id="hoodie-cost">$0.00</span></div>
+        <div class="summary-line"><span id="beanie-label">Beanie × 0</span><span id="beanie-cost">$0.00</span></div>
+        <div class="summary-total"><span>ESTIMATED TOTAL</span><span id="total">$45.00</span></div>
+        <button class="button" type="submit">REVIEW ORDER <span>↗</span></button>
+        <p id="order-message" class="order-message" role="status">Your demo order is ready for review! This page does not process payments.</p>
+        <p class="order-note">Class project demo only. No payment is taken and no order is sent. A real checkout service would be needed to accept orders.</p>
+      </aside>
+    </form>
+  </main>
+
+  <!-- FOOTER -->
+   
+  <footer><a class="wordmark" href="index.html">CHA5ER<span>.</span></a><p>© 2026 CHA5ER. ALL RIGHTS RESERVED.</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
